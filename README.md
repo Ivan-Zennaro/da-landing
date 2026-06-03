@@ -1,11 +1,17 @@
 # da-landing
 
-Landing page for the DA app beta.
+Landing page for halfpast — the dating app, now on the App Store.
 
 ## Run locally
 
 ```bash
 python3 -m http.server 8080
+```
+
+# Hot reloead
+```bash
+npm install -g live-server
+live-server --port=8080
 ```
 
 Then open [http://localhost:8080](http://localhost:8080).
